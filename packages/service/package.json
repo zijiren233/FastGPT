@@ -27,7 +27,7 @@
     "jsonwebtoken": "^9.0.2",
     "lodash": "^4.17.21",
     "mammoth": "^1.6.0",
-    "mongoose": "^8.10.1",
+    "mongoose": "^8.22.1",
     "multer": "2.0.1",
     "mysql2": "^3.11.3",
     "next": "14.2.28",
